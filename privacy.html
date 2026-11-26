@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · Living Notch CZ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <nav><a href="./">Inicio</a><a href="privacy.html">Privacidad</a></nav>
+
+    <h1>Política de privacidad</h1>
+    <p class="lead">Última actualización: 26 de noviembre de 2026.</p>
+
+    <p>Living Notch CZ es una aplicación de escritorio para Windows. Funciona en tu PC y no tiene servidores propios: el desarrollador no recibe, guarda ni ve tus datos.</p>
+
+    <h2>Datos de Google</h2>
+    <p>Solo si eliges «Conectar Google», la app te pide estos permisos:</p>
+    <ul>
+      <li><code>calendar.readonly</code>: leer los eventos de tu calendario para mostrarlos en la agenda del día.</li>
+      <li><code>calendar.events</code>: agregar los eventos que tú creas desde la app a tu calendario principal y borrar los que la app creó.</li>
+      <li><code>calendar.app.created</code>: crear y editar el calendario «Exámenes», que la app crea para tus exámenes.</li>
+      <li><code>gmail.readonly</code>: solo si activas «Incluir Gmail». La app lee hasta 30 correos recientes que parecen confirmaciones (vuelos, alojamientos, entradas) y toma de ellos la fecha, la hora y el título de la reserva.</li>
+    </ul>
+
+    <h2>Qué se hace con esos datos</h2>
+    <ul>
+      <li>Los eventos y las reservas se muestran en la app y quedan en la memoria de tu PC mientras la app está abierta. No se envían a nadie más.</li>
+      <li>El contenido de los correos no se guarda: solo se conservan, en memoria, las reservas encontradas.</li>
+      <li>Para seguir conectada, la app guarda el token de acceso de Google en el Administrador de credenciales de Windows, no en un archivo.</li>
+      <li>En la carpeta de configuración de la app (<code>%APPDATA%\LivingNotchCZ</code>) se guarda el identificador del calendario «Exámenes».</li>
+      <li>Los datos de Google no se venden, no se usan para publicidad, no se usan para entrenar modelos de inteligencia artificial y no se comparten con terceros.</li>
+    </ul>
+    <p>El uso que hace Living Notch CZ de la información recibida de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos del usuario de los servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+    <h2>Cómo quitar el acceso</h2>
+    <ul>
+      <li>Desactivar «Incluir Gmail» detiene la lectura de correos y borra las reservas de la memoria.</li>
+      <li>«Desconectar» en la app borra el token guardado.</li>
+      <li>Para revocar el permiso desde Google, entra a <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> y quita Living Notch CZ.</li>
+      <li>Al desinstalar, la app pregunta si también quieres borrar tus datos. Si aceptas, se borran su configuración y la sesión de Google.</li>
+    </ul>
+
+    <h2>Otros servicios que puedes activar</h2>
+    <p>Cada uno recibe solo lo necesario, y únicamente si usas esa sección:</p>
+    <ul>
+      <li>Letras: el título, el artista, el álbum y la duración de la canción van a lrclib.net.</li>
+      <li>Acciones: los símbolos que elijas van a Yahoo Finance.</li>
+      <li>Sol y clima: la ciudad que buscas y sus coordenadas van a Open-Meteo.</li>
+      <li>Fútbol: las ligas que eliges y las fechas a mostrar van a ESPN.</li>
+      <li>Compartir archivos: viaja solo por tu red local, sin pasar por internet.</li>
+    </ul>
+
+    <h2>Cambios y contacto</h2>
+    <p>Si esta política cambia, se actualizará esta página y su fecha. Para consultas, escribe al correo de asistencia que muestra la pantalla de permisos de Google al conectar la app.</p>
+
+    <footer class="muted">Living Notch CZ · <a href="./">Inicio</a></footer>
+  </main>
+</body>
+</html>
